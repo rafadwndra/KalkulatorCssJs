@@ -1,0 +1,137 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #121212;
+}
+
+.calculator {
+    border: 2px solid #1e3799;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: #242424;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 24px;
+    text-align: right;
+    padding: 5px;
+    background-color: #000;
+    color: #fff;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #333;
+    color: #0ff;
+}
+
+.operator {
+    background-color: #0066cc;
+    color: white;
+}
+
+.equal {
+    background-color: #00e5ff;
+    color: #000;
+}
+
+
+
+.calculator-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    max-width: 800px;
+}
+
+.history-container {
+    width: 250px;
+    border: 2px solid #1e3799;
+    border-radius: 15px;
+    padding: 15px;
+    background-color: #242424;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+    max-height: 450px;
+    display: flex;
+    flex-direction: column;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #0066cc;
+}
+
+.history-header h3 {
+    margin: 0;
+    color: #fff;
+}
+
+.history-header button {
+    padding: 5px 10px;
+    font-size: 14px;
+    background-color: #cc0000;
+}
+
+.history-list {
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.history-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #333;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.history-item:hover {
+    background-color: #444;
+}
+
+.history-expression {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.history-result {
+    color: #0ff;
+    font-size: 18px;
+    text-align: right;
+}
+
+/* tampilan mobile */
+@media (max-width: 768px) {
+    .calculator-container {
+        flex-direction: column;
+    }
+    
+    .history-container {
+        width: 100%;
+    }
+}
